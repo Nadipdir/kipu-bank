@@ -1,6 +1,7 @@
 # KipuBank Smart Contract Project
+This repository contains the smart contract and deployment files for the **KipuBank** project. It is a non-custodial decentralized banking contract built with **Solidity** and **Hardhat** that allows users to deposit and withdraw ETH based on predefined rules and enforced transaction limits.
 
-This repository contains the smart contract and deployment files for the **KipuBank** project, a simple, non-custodial decentralized banking contract that allows users to deposit and withdraw ETH based on predefined rules.
+The contract has been successfully deployed and verified on the **Sepolia Testnet**.
 
 The project was built using the **Hardhat** development environment, **Solidity 0.8.26**, and deployed to the **Sepolia Testnet**.
 
